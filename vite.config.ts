@@ -5,6 +5,8 @@ import { defineConfig } from "vite"
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Served from https://yassinech.com/email-preview/ (GitHub Pages project site).
+  base: "/email-preview/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
